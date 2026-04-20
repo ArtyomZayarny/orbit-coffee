@@ -8,13 +8,13 @@ export default function Tweaks() {
   const [open, setOpen] = useState(false);
 
   return (
-    <>
+    <div className="tweaks-root">
       <button
         onClick={() => setOpen(o => !o)}
         style={{
           position: 'fixed', left: 24, top: 96, zIndex: 119,
           width: 40, height: 40, borderRadius: '50%',
-          border: '1px solid var(--line-2)', background: 'var(--milk)',
+          border: '1px solid var(--line-2)', background: 'var(--color-milk)',
           cursor: 'pointer', fontSize: 14, boxShadow: '0 10px 20px -10px rgba(34,24,17,0.25)'
         }}
         aria-label="Tweaks"
@@ -57,6 +57,6 @@ export default function Tweaks() {
           </div>
         </div>
       )}
-    </>
+    </div>
   );
 }
